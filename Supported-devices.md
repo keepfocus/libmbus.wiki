@@ -1,3 +1,5 @@
+## M-Bus units
+
 Incomplete list of supported devices.
 
 <table>
@@ -64,7 +66,7 @@ Incomplete list of supported devices.
 </tr>
 
 <tr>
-<th>[A2S M-Bus 10](http://www.a2s.pl/en/m-bus-10-p-3150.html)</th>
+<th><a href="http://www.a2s.pl/en/m-bus-10-p-3150.html">[A2S M-Bus 10]</a></th>
 <th>Serial-MBUS</th>
 <th>OK</th>
 </tr>
