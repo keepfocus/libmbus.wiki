@@ -60,27 +60,27 @@ Incomplete list of supported devices.
 </tr>
 
 <tr>
-<th>PiiGAB 810</th>
-<th>Ethernet-MBUS (TCP and UDP)</th>
-<th>OK</th>
+<td>PiiGAB 810</td>
+<td>Ethernet-MBUS (TCP and UDP)</td>
+<td>OK</td>
 </tr>
 
 <tr>
-<th><a href="http://www.a2s.pl/en/m-bus-10-p-3150.html">[A2S M-Bus 10]</a></th>
-<th>Serial-MBUS</th>
-<th>OK</th>
+<td><a href="http://www.a2s.pl/en/m-bus-10-p-3150.html">A2S M-Bus 10</a></td>
+<td>Serial-MBUS</td>
+<td>OK</td>
 </tr>
 
 <tr>
-<th>Hantz LS100</th>
-<th>Serial-MBUS</th>
-<th>OK</th>
+<td>Hantz LS100</td>
+<td>Serial-MBUS</td>
+<td>OK</td>
 </tr>
 
 <tr>
-<th>Perle SDS2</th>
-<th>Serial-MBUS</th>
-<th>OK</th>
+<td>Perle SDS2</td>
+<td>Serial-MBUS</td>
+<td>OK</td>
 </tr>
 
 </table>
