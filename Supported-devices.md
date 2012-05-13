@@ -31,10 +31,54 @@ Incomplete list of supported devices.
 </tr>
 
 <tr>
-<td>Kamstrup</td>
+<td>Kamstrup F22</td>
 <td>SVM</td>
 <td>Heat</td>
 <td>OK (also multi-telegram transfer)</td>
+</tr>
+
+<tr>
+<td>DHZ 5/63 Professional MBus</td>
+<td></td>
+<td></td>
+<td>OK</td>
+</tr> 
+</table>
+
+## Media converters
+
+Incomplete list of supported devices.
+
+<table>
+
+<tr>
+<th>Device name</th>
+<th>Type</th>
+<th>Status/Comment</th>
+</tr>
+
+<tr>
+<th>PiiGAB 810</th>
+<th>Ethernet-MBUS (TCP and UDP)</th>
+<th>OK</th>
+</tr>
+
+<tr>
+<th>[A2S M-Bus 10](http://www.a2s.pl/en/m-bus-10-p-3150.html)</th>
+<th>Serial-MBUS</th>
+<th>OK</th>
+</tr>
+
+<tr>
+<th>Hantz LS100</th>
+<th>Serial-MBUS</th>
+<th>OK</th>
+</tr>
+
+<tr>
+<th>Perle SDS2</th>
+<th>Serial-MBUS</th>
+<th>OK</th>
 </tr>
 
 </table>
