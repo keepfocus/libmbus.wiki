@@ -40,9 +40,9 @@ Incomplete list of supported devices.
 </tr>
 
 <tr>
-<td>DHZ 5/63 Professional MBus</td>
-<td></td>
-<td></td>
+<td>NZR DHZ 5/63 Professional MBus</td>
+<td>NZR</td>
+<td>Electricity</td>
 <td>OK</td>
 </tr> 
 
