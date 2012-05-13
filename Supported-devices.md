@@ -45,6 +45,14 @@ Incomplete list of supported devices.
 <td></td>
 <td>OK</td>
 </tr> 
+
+<tr>
+<td>EMU M-Bus Master 20</td>
+<td></td>
+<td></td>
+<td>OK</td>
+</tr> 
+
 </table>
 
 ## Media converters
