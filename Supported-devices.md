@@ -34,14 +34,7 @@ Incomplete list of supported devices.
 <td>Kamstrup</td>
 <td>SVM</td>
 <td>Heat</td>
-<td>OK</td>
-</tr>
-
-<tr>
-<td>Kamstrup</td>
-<td>SVM</td>
-<td>Heat</td>
-<td>OK</td>
+<td>OK (also multi-telegram transfer)</td>
 </tr>
 
 </table>
