@@ -40,7 +40,7 @@ Incomplete list of supported devices.
 </tr>
 
 <tr>
-<td>NZR DHZ 5/63 Professional MBus</td>
+<td><a href="http://www.nzr.de/de/produkte/elektrizitaetszaehler-1,1/elektronische-wechselstromzaehler-fuer-hutschiene,1/wechselstromzaehler-dhz.html">NZR DHZ 5/63 Professional MBus</a></td>
 <td>NZR</td>
 <td>Electricity</td>
 <td>OK</td>
