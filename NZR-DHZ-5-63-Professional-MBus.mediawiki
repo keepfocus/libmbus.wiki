@@ -1,0 +1,17 @@
+==Baud rates==
+The device does not automatically detect baud rate and at any given time supports only one speed (despite that the standard seems to expect that 300Bd is always supported). In my case the initial baud rate was 2400 Bd. This can be changed to any standard rate between 300 and 9600 by the MBus command.
+
+In some documents there is mentioned that the rate is configurable - does it mean by the magnet?
+
+==Address==
+The address is also mentioned to be configurable, but how?
+
+==Data==
+There are provided 7 data records:
+# DataRecord id="0", Function=Instantaneous value, Energy (Wh) - total energy counter (resolution 1Wh)
+# DataRecord id="1", Function=Instantaneous value, Energy (Wh) - user resettable energy counter (resolution 1Wh)
+# DataRecord id="2", Function=Instantaneous value, Voltage (V) - current Voltage (resolution 0.1V)
+# DataRecord id="3", Function=Instantaneous value, Current (A) - current AC current (resolution 0.1A)
+# DataRecord id="4", Function=Instantaneous value, Power (W) - current power (resolution 1W)
+# DataRecord id="5", Function=Instantaneous value, Fabrication number - seems to be the secondary address
+# DataRecord id="6", Function>Manufacturer specific, single byte value, unknown meaning
