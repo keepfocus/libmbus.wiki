@@ -191,6 +191,12 @@ Incomplete list of supported devices.
 </tr>
 
 <tr>
+<td><a href="https://github.com/rscada/libmbus/raw/master/hardware/MBus_USB.pdf">MBus USB (homebrew)</a></td>
+<td>Serial-MBUS</td>
+<td>OK</td>
+</tr>
+
+<tr>
 <td>Perle SDS2</td>
 <td>Serial-MBUS</td>
 <td>OK</td>
