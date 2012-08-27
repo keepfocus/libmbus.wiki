@@ -179,7 +179,13 @@ Incomplete list of supported devices.
 </tr>
 
 <tr>
-<td><a href="http://www.a2s.pl/en/m-bus-10-p-3150.html">A2S M-Bus 10</a></td>
+<td><a href="http://www.a2s.pl/en/m-bus-10-p-3150.html">A2S MBus 10</a></td>
+<td>Serial-MBUS</td>
+<td>OK</td>
+</tr>
+
+<tr>
+<td><a href="http://www.a2s.pl/en/mbus-60-p-5344.html">A2S MBus 60</a></td>
 <td>Serial-MBUS</td>
 <td>OK</td>
 </tr>
