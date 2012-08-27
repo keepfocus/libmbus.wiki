@@ -165,6 +165,13 @@ Incomplete list of supported devices.
 <td>OK</td>
 </tr>
 
+<tr>
+<td><a href="http://www.flowservice.pl/oferta.html">FlowService FlowSlave01</a></td>
+<td>@@@</td>
+<td>Other</td>
+<td>OK</td>
+</tr>
+
 </table>
 
 ## Media converters
