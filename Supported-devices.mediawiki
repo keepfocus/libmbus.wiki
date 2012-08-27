@@ -103,6 +103,13 @@ Incomplete list of supported devices.
 </tr>
 
 <tr>
+<td>ABB OD4165</td>
+<td>ABB</td>
+<td>Electricity</td>
+<td>OK</td>
+</tr>
+
+<tr>
 <td>Landis+Gyr Ultraheat T230</td>
 <td>LUG</td>
 <td>Heat: Outlet</td>
