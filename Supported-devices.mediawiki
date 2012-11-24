@@ -222,4 +222,11 @@ Incomplete list of supported devices.
 <td>OK</td>
 </tr>
 
+<tr>
+<td><a href="http://www.solvimus.de/smart-metering/m-bus-master/">Solvimus M-Bus M13
+</a></td>
+<td>Serial-MBUS</td>
+<td>OK</td>
+</tr>
+
 </table>
