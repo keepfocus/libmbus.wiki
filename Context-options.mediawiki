@@ -1,6 +1,6 @@
 ==M-Bus Context options==
 
-Each M-Bus handle has a variety of context-specific options. These options can be changed with the function <code>mbus_context_set_option</code>.
+Each M-Bus handle has a variety of context-specific options. These options can be changed with the function <code>mbus_context_set_option</code>. Each option is of the enumeration type <code>mbus_context_option</code>.
 
 * Option: <code>MBUS_OPTION_MAX_RETRY</code>
 
@@ -8,7 +8,7 @@ Range: <code>0 - 9</code>
 
 Default: <code>0</code>
 
-Description: This option defines the maximum attempts of retransmission to get data from a M-Bus device.
+Description: This option defines the maximum attempts of retransmission to get data from a M-Bus device. Zero means no attempts of retransmission.
 
 * Option: <code>MBUS_OPTION_PURGE_FIRST_FRAME</code>
 
