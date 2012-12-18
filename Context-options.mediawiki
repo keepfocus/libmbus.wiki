@@ -1,0 +1,24 @@
+==M-Bus Context options==
+
+Each M-Bus handle has a variety of context-specific options. These options can be changed with the function <code>mbus_context_set_option</code>.
+
+* Option: <code>MBUS_OPTION_MAX_RETRY</code>
+
+Range: <code>0 - 9</code>
+
+Default: <code>0</code>
+
+Description: This option defines the maximum attempts of retransmission to get data from a M-Bus device.
+
+* Option: <code>MBUS_OPTION_PURGE_FIRST_FRAME</code>
+
+Default: <code>MBUS_FRAME_PURGE_M2S</code>
+
+Range: <code>MBUS_FRAME_PURGE_NONE | MBUS_FRAME_PURGE_M2S | MBUS_FRAME_PURGE_S2M</code>
+
+Description: This option controls the echo cancelation for <code>mbus_recv_frame</code>.
+
+Available values are:
+# <code>MBUS_FRAME_PURGE_NONE</code> = no echo cancelation
+# <code>MBUS_FRAME_PURGE_M2S</code> = echo cancelation for first frame from master to slave
+# <code>MBUS_FRAME_PURGE_S2M</code> = echo cancelation for first frame from slave to master
