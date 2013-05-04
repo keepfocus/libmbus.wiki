@@ -1,0 +1,3 @@
+Please keep in mind that binaries from libmbus are created with libtool, so the execution of valgrind differ:
+
+<code>libtool e valgrind binary [parameters]</code>
