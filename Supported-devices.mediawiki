@@ -1,4 +1,4 @@
-## M-Bus units
+# M-Bus units
 
 Incomplete list of supported devices.
 
