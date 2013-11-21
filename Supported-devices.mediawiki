@@ -339,7 +339,7 @@ Incomplete list of supported devices.
 <tr>
 <td>Relay</td>
 <td>PW3/PW20/PW60</td>
-<td></td>
+<td>EMU PW60</td>
 <td>Serial-MBUS</td>
 <td>OK</td>
 </tr>
