@@ -5,127 +5,154 @@ Incomplete list of supported devices.
 <table>
 
 <tr>
-<th>Device name</th>
+<th>Manufacturer</th>
+<th>Model name</th>
 <th>Manufacturer code</th>
+<th>OEM Versions</th>
 <th>Medium</th>
 <th>Status/Comment</th>
 </tr>
 
 <tr>
-<td>Nemo96HD+</td>
 <td>IME</td>
-<td>Electricity</td>
-<td>OK</td>
-</tr>
-
-<tr>
-<td>CMD-3PD-M</td>
-<td>LDR</td>
+<td><a href="http://www.ime-messgeraete.de/imed-nemo.html#Encastre96x96">Nemo96HD+</a></td>
+<td>IME</td>
+<td></td>
 <td>Electricity</td>
 <td>OK</td>
 </tr>
 
 <tr>
 <td></td>
+<td>CMD-3PD-M</td>
+<td>LDR</td>
+<td></td>
+<td>Electricity</td>
+<td>OK</td>
+</tr>
+
+<tr>
+<td>Schlumberger Industries Ltd.</td>
+<td></td>
 <td>SLB</td>
+<td></td>
 <td>Heat: Outlet</td>
 <td>OK</td>
 </tr>
 
 <tr>
-<td>Kamstrup F22</td>
+<td>Kamstrup</td>
+<td>F22</td>
 <td>SVM</td>
+<td></td>
 <td>Heat</td>
 <td>OK (also multi-telegram transfer)</td>
 </tr>
 
 <tr>
-<td><a href="http://www.nzr.de/de/produkte/elektrizitaetszaehler-1,1/elektronische-wechselstromzaehler-fuer-hutschiene,1/wechselstromzaehler-dhz.html">NZR DHZ 5/63 Professional MBus</a></td>
 <td>NZR</td>
+<td><a href="http://www.nzr.de/de/produkte/elektrizitaetszaehler-1,1/elektronische-wechselstromzaehler-fuer-hutschiene,1/wechselstromzaehler-dhz.html">DHZ 5/63 Professional MBus</a></td>
+<td>NZR</td>
+<td></td>
 <td>Electricity</td>
 <td>[[NZR-DHZ-5-63-Professional-MBus|OK]]</td>
 </tr> 
 
 <tr>
-<td>EMU M-Bus Master 20</td>
-<td></td>
-<td></td>
-<td>OK</td>
-</tr>
-
-<tr>
-<td>Itron CYBLE M-Bus 1.4</td>
+<td>Itron</td>
+<td>CYBLE M-Bus 1.4</td>
 <td>ACW</td>
+<td></td>
 <td>Water</td>
 <td>OK</td>
 </tr>
 
 <tr>
-<td>Itron BM +m</td>
+<td>Itron</td>
+<td>BM +m</td>
 <td>ACW</td>
+<td></td>
 <td>Cold Water</td>
 <td>OK</td>
 </tr>
 
 <tr>
-<td>Itron Integral MK MaXX</td>
+<td>Itron</td>
+<td>Integral MK MaXX</td>
 <td>SLB</td>
+<td></td>
 <td>Heat: Outlet</td>
 <td>OK</td>
 </tr>
 
 <tr>
-<td>Itron CF 51</td>
+<td>Itron</td>
+<td>CF 51</td>
 <td>ACW</td>
+<td></td>
 <td>Heat / Cooling load meter</td>
 <td>OK</td>
 </tr>
 
 <tr>
-<td>Itron CF 55</td>
+<td>Itron</td>
+<td>CF 55</td>
 <td>ACW</td>
+<td></td>
 <td>Heat: Inlet</td>
 <td>OK</td>
 </tr>
 
 <tr>
-<td>Itron CF Echo 2</td>
+<td>Itron</td>
+<td>CF Echo 2</td>
 <td>ACW</td>
+<td></td>
 <td>Heat: Outlet</td>
 <td>OK</td>
 </tr>
 
 <tr>
-<td>ABB F95 770</td>
-<td>HYD</td>
-<td>Heat: Outlet</td>
-<td>OK</td>
-</tr>
-
-<tr>
-<td>ABB OD4165</td>
 <td>ABB</td>
+<td>F95 770</td>
+<td>HYD</td>
+<td></td>
+<td>Heat: Outlet</td>
+<td>OK</td>
+</tr>
+
+<tr>
+<td>ABB</td>
+<td>OD4165</td>
+<td>ABB</td>
+<td></td>
 <td>Electricity</td>
 <td>OK</td>
 </tr>
 
 <tr>
-<td>Landis+Gyr Ultraheat T230</td>
+<td>Landis+Gyr</td>
+<td>Ultraheat T230</td>
 <td>LUG</td>
+<td></td>
 <td>Heat: Outlet</td>
 <td>OK</td>
 </tr>
 
 <tr>
-<td>Actaris Megacontrol CF-50</td>
+<td>Actaris</td>
+<td>Megacontrol CF-50</td>
 <td>SLB</td>
+<td></td>
 <td>Heat: Outlet</td>
 <td>OK</td>
 </tr>
 
 <tr>
-<td>Minol Minocal C2</td>
+<td>Minol</td>
+<td>Minocal C2</td>
 <td>ZRM</td>
+<td></td>
 <td>Heat: Outlet</td>
 <td>OK</td>
 </tr>
@@ -133,44 +160,101 @@ Incomplete list of supported devices.
 <tr>
 <td>Minol Minocal WR3</td>
 <td>ZRM</td>
+<td></td>
 <td>Heat: Outlet</td>
 <td>OK</td>
 </tr>
 
 <tr>
-<td>Elster TMP-A</td>
+<td>Elster</td>
+<td>TMP-A</td>
 <td>ELS</td>
+<td></td>
 <td>Water</td>
 <td>OK</td>
 </tr>
 
 <tr>
-<td>EMH DIZ</td>
 <td>EMH</td>
+<td>DIZ</td>
+<td>EMH</td>
+<td></td>
 <td>Electricity</td>
 <td>OK</td>
 </tr>
 
 <tr>
-<td>Kamstrup Multical 602</td>
+<td>Kamstrup</td>
+<td>Multical 602</td>
 <td>KAM</td>
+<td></td>
 <td>Heat: Outlet</td>
 <td>OK</td>
 </tr>
 
 <tr>
-<td>Sensus PolluTherm</td>
+<td>Sensus</td>
+<td>PolluTherm</td>
 <td>SPX</td>
+<td></td>
 <td>Heat: Outlet</td>
 <td>OK</td>
 </tr>
 
 <tr>
-<td><a href="http://www.flowservice.pl/oferta.html">FlowService FlowSlave01</a></td>
+<td><a href="http://www.flowservice.pl/oferta.html">FlowService</a></td>
+<td>FlowSlave01</td>
 <td>@@@</td>
+<td></td>
 <td>Other</td>
 <td>OK</td>
 </tr>
+
+<tr>
+<td>Elvaco</td>
+<td>CMe10/11/20</td>
+<td>ELV</td>
+<td>Relay THI/THO</td>
+<td>Temperature</td>
+<td>OK</td>
+</tr>
+
+<tr>
+<td>Relay</td>
+<td>Padpuls M1/M1C/M2/M2C/M4/M4L</td>
+<td>REL</td>
+<td></td>
+<td>Impulse counter (for water/oil/gas/heat/electricity)</td>
+<td>OK</td>
+</tr>
+
+<tr>
+<td>EMU</td>
+<td>Professional/Allrounder 3/5 & 3/75 M-Bus</td>
+<td>EMU</td>
+<td></td>
+<td>Electricity</td>
+<td>OK</td>
+</tr>
+
+<tr>
+<td>Rossweiner</td>
+<td><a href="http://www.rossweiner.de/fileadmin/kundendaten/PDF/Modularis.pdf">ETK/ETW Modularis M-Bus</a></td>
+<td>HYD</td>
+<td></td>
+<td>Water</td>
+<td>Bug in some models, see #61</td>
+</tr>
+
+<tr>
+<td>Rossweiner</td>
+<td><a href="http://www.rossweiner.de/fileadmin/kundendaten/TI/heatsonic_kplt_aus_TI_Warememengenzaehler_012013.pdf">Heat Sonic M-Bus</a></td>
+<td>HYD</td>
+<td></td>
+<td>Heat</td>
+<td>OK</td>
+</tr>
+
 
 </table>
 
@@ -181,52 +265,87 @@ Incomplete list of supported devices.
 <table>
 
 <tr>
-<th>Device name</th>
+<th>Manufacturer</th>
+<th>Model</th>
+<th>OEM names</th>
 <th>Type</th>
 <th>Status/Comment</th>
 </tr>
 
 <tr>
-<td>PiiGAB 810</td>
+<td>PiiGAB</td>
+<td>810</td>
 <td>Ethernet-MBUS (TCP and UDP)</td>
 <td>OK</td>
 </tr>
 
 <tr>
-<td><a href="http://www.a2s.pl/en/m-bus-10-p-3150.html">A2S MBus 10</a></td>
+<td>A2S</td>
+<td><a href="http://www.a2s.pl/en/m-bus-10-p-3150.html">MBus 10</a></td>
 <td>Serial-MBUS</td>
 <td>OK</td>
 </tr>
 
 <tr>
-<td><a href="http://www.a2s.pl/en/mbus-60-p-5344.html">A2S MBus 60</a></td>
+<td>A2S</td>
+<td><a href="http://www.a2s.pl/en/mbus-60-p-5344.html">MBus 60</a></td>
 <td>Serial-MBUS</td>
 <td>OK</td>
 </tr>
 
 <tr>
-<td>Hantz LS100</td>
+<td>Hantz</td>
+<td>LS100</td>
 <td>Serial-MBUS</td>
 <td>OK</td>
 </tr>
 
 <tr>
+<td></td>
 <td><a href="https://github.com/rscada/libmbus/raw/master/hardware/MBus_USB.pdf">MBus USB (homebrew)</a></td>
 <td>Serial-MBUS</td>
 <td>OK</td>
 </tr>
 
 <tr>
-<td>Perle SDS2</td>
+<td>Perle</td>
+<td>SDS2</td>
+<td></td>
 <td>Serial-MBUS</td>
 <td>OK</td>
 </tr>
 
 <tr>
-<td><a href="http://www.solvimus.de/smart-metering/m-bus-master/">Solvimus M-Bus M13
-</a></td>
+<td>Solvimus</td>
+<td><a href="http://www.solvimus.de/smart-metering/m-bus-master/">M-Bus PS20/PS80/M13</a></td>
+<td></td>
 <td>Serial-MBUS</td>
 <td>OK</td>
 </tr>
+
+<tr>
+<td>EMU</td>
+<td>M-Bus Master 20/100 RS232</td>
+<td></td>
+<td>Serial-MBUS</td>
+<td>OK</td>
+</tr>
+
+<tr>
+<td>Relay</td>
+<td>PW3/PW20/PW60</td>
+<td></td>
+<td>Serial-MBUS</td>
+<td>OK</td>
+</tr>
+
+<tr>
+<td>Elvaco</td>
+<td>CMeX10S/CMeX11S/CMeX12S/CMeX13S</td>
+<td></td>
+<td>Serial-MBUS</td>
+<td>OK</td>
+</tr>
+
 
 </table>
