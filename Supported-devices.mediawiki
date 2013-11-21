@@ -258,7 +258,7 @@ Incomplete list of supported devices.
 
 </table>
 
-## Media converters
+# Media converters
 
 Incomplete list of supported devices.
 
@@ -275,6 +275,7 @@ Incomplete list of supported devices.
 <tr>
 <td>PiiGAB</td>
 <td>810</td>
+<td></td>
 <td>Ethernet-MBUS (TCP and UDP)</td>
 <td>OK</td>
 </tr>
@@ -282,6 +283,7 @@ Incomplete list of supported devices.
 <tr>
 <td>A2S</td>
 <td><a href="http://www.a2s.pl/en/m-bus-10-p-3150.html">MBus 10</a></td>
+<td></td>
 <td>Serial-MBUS</td>
 <td>OK</td>
 </tr>
@@ -289,6 +291,7 @@ Incomplete list of supported devices.
 <tr>
 <td>A2S</td>
 <td><a href="http://www.a2s.pl/en/mbus-60-p-5344.html">MBus 60</a></td>
+<td></td>
 <td>Serial-MBUS</td>
 <td>OK</td>
 </tr>
@@ -296,6 +299,7 @@ Incomplete list of supported devices.
 <tr>
 <td>Hantz</td>
 <td>LS100</td>
+<td></td>
 <td>Serial-MBUS</td>
 <td>OK</td>
 </tr>
@@ -303,6 +307,7 @@ Incomplete list of supported devices.
 <tr>
 <td></td>
 <td><a href="https://github.com/rscada/libmbus/raw/master/hardware/MBus_USB.pdf">MBus USB (homebrew)</a></td>
+<td></td>
 <td>Serial-MBUS</td>
 <td>OK</td>
 </tr>
